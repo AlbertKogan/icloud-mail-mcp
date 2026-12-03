@@ -1,0 +1,8 @@
+node_modules
+.dev.vars
+.dev.vars.*
+.prod.vars
+.env
+.env.*
+.wrangler
+dist

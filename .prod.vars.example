@@ -1,0 +1,6 @@
+# Copy to .prod.vars (gitignored). deploy.sh uploads these to the Worker.
+# Do NOT put ICLOUD_APP_PASSWORD or OAUTH_CLIENT_SECRET here: set them with `wrangler secret put`.
+ICLOUD_EMAIL=you@icloud.com
+OAUTH_CLIENT_ID=your_github_oauth_client_id
+ALLOWED_USER=your_numeric_github_id
+PUBLIC_ORIGIN=https://icloud-mail-mcp.your-subdomain.workers.dev
